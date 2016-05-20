@@ -9,7 +9,7 @@
 
 code[class*="language-"],
 pre[class*="language-"] {
-  color: #111;
+  color: #c4c5c6;
   direction: ltr;
   font-family: Menlo, Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
   text-align: left;
@@ -27,11 +27,12 @@ pre[class*="language-"] {
   -ms-hyphens: none;
   hyphens: none;
   font-size: .9rem;
+	-webkit-font-smoothing: subpixel-antialiased;
 }
 
 pre[class*="language-"],
 :not(pre) > code[class*="language-"] {
-  background: #f4f4f4;
+  background: #36383a;
   /* #141414 */
 }
 
@@ -47,13 +48,13 @@ pre[class*="language-"] {
 
 pre[class*="language-"]::selection {
   /* Safari */
-  background: rgba(0, 0, 30, .1);
+  background: rgba(0, 0, 0, .9);
   /* #282A2B */
 }
 
 pre[class*="language-"]::selection {
   /* Firefox */
-  background: rgba(0, 0, 30, .1);
+  background: rgba(0, 0, 0, .9);
   /* #282A2B */
 }
 
@@ -65,7 +66,7 @@ pre[class*="language-"]::-moz-selection,
 code[class*="language-"]::-moz-selection,
 code[class*="language-"]::-moz-selection {
   text-shadow: none;
-  background: rgba(0, 0, 30, .1);
+  background: rgba(0, 0, 0, .9);
   /* #EDEDED */
 }
 
@@ -74,7 +75,7 @@ pre[class*="language-"]::selection,
 code[class*="language-"]::selection,
 code[class*="language-"]::selection {
   text-shadow: none;
-  background: rgba(0, 0, 30, .1);
+  background: rgba(0, 0, 0, .9);
   /* #EDEDED */
 }
 
@@ -91,13 +92,15 @@ code[class*="language-"]::selection {
 .token.prolog,
 .token.doctype,
 .token.cdata {
-  color: #67757e;
+  color: #8a8b8d;
   /* #777777 */
 }
 
-.token.punctuation,
+.token.punctuation {
+	color: #91979D;
+}
 .token.operator {
-  color: #000;
+  color:  #cda869;
   /*opacity: .7;*/
 }
 
@@ -106,13 +109,13 @@ code[class*="language-"]::selection {
 }
 
 .token.tag {
-  color: #0070C2;
+  color: #63A1C2;
 }
 
 .token.boolean,
 .token.number,
 .token.deleted {
-  color: #F25C24;
+  color: #F99157;
   /* #CF6A4C */
 }
 
@@ -120,7 +123,7 @@ code[class*="language-"]::selection {
 .token.constant,
 .token.symbol,
 .token.builtin {
-  color: #0070C2;
+  color: #63A1C2;
   /* #F9EE98 */
 }
 
@@ -129,7 +132,7 @@ code[class*="language-"]::selection {
 }
 
 .token.attr-name {
-  color: #363A42;
+  color: #e3c485;
 }
 
 .token.attr-value,
@@ -140,17 +143,17 @@ code[class*="language-"]::selection {
 .language-css .token.string,
 .style .token.string,
 .token.inserted {
-  color: #009E56;
+  color: #87C6A8;
   /* #8F9D6A */
 }
 
 .token.variable {
-  color: #4244A1;
+  color: #63A1C2;
 }
 
 .token.atrule,
 .token.keyword {
-  color: #A83639;
+  color: #8ADDF4;
   /* #7587A6 */
 }
 
@@ -198,5 +201,5 @@ pre[data-line] {
 
 code[class*=language-scss],
 .language-css {
-  color: #009E56;
+  color: #CC99CC;
 }
